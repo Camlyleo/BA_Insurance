@@ -1,0 +1,20 @@
+{
+  "_comment": "Words replaced ONLY in the audio narration (not on slides). Add your own acronyms here.",
+  "BA": "B.A.",
+  "BAs": "B.A.s",
+  "KPI": "K.P.I.",
+  "KPIs": "K.P.I.s",
+  "FNOL": "F-NOL",
+  "UAT": "U.A.T.",
+  "BRD": "B.R.D.",
+  "FRD": "F.R.D.",
+  "MoSCoW": "Moscow",
+  "IFRS 17": "I.F.R.S. seventeen",
+  "Solvency II": "Solvency Two",
+  "e.g.": "for example",
+  "i.e.": "that is",
+  "vs.": "versus",
+  "IRDAI": "I.R.D.A.I.",
+  "LIC": "L.I.C.",
+  "ICU": "I.C.U."
+}

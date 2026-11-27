@@ -1,0 +1,62 @@
+# Business Analysis in Insurance: Foundations
+
+## Why business analysis matters in insurance
+
+Welcome to this module on business analysis in the insurance industry. Insurance is a business built on promises. A customer pays a premium today in exchange for a promise that the insurer will pay a valid claim tomorrow. Every product, process and system in an insurer exists to price, sell, administer and honour those promises.
+
+Business analysts sit between the business and technology teams. They help underwriters, claims handlers, actuaries, finance and compliance teams describe what they need, and they translate those needs into clear requirements that developers and vendors can build and test. In insurance, the stakes are high: a poorly specified rating rule can misprice thousands of policies, and a gap in a claims workflow can lead to unfair customer outcomes and regulatory fines.
+
+## The insurance value chain
+
+Before you can analyse an insurer, you need to understand how it creates value. The insurance value chain usually starts with product development, where the insurer designs cover, exclusions and pricing. It continues with distribution, through brokers, agents, comparison websites or direct channels. Then comes underwriting, where risks are assessed and accepted or declined. Policy administration manages the policy over its life, including endorsements, renewals and cancellations. Claims management handles losses when they occur. Finally, reinsurance and finance protect the balance sheet and report results.
+
+As a business analyst, you will rarely work on the whole chain at once, but you must understand how a change in one area affects the others. For example, adding a new optional cover to a home product affects the quote journey, the rating engine, policy documents, the claims system and financial reporting.
+
+Key terms in the value chain:
+
+Premium: The amount the policyholder pays the insurer for cover over a defined period.
+Underwriting: The process of assessing a risk and deciding whether to accept it, and on what terms and price.
+Policy administration: The set of activities that manage a policy from issue to expiry, including changes and renewals.
+Reinsurance: Insurance bought by an insurer to transfer part of its own risk to another company.
+
+## The claims lifecycle
+
+Claims are the moment of truth for an insurer. This is when the customer finds out whether the promise is kept. A typical claims lifecycle follows a clear sequence of steps.
+
+Step 1: First notification of loss, where the customer reports the incident.
+Step 2: Triage and coverage check against the policy terms.
+Step 3: Investigation and assessment of the loss, sometimes with a loss adjuster.
+Step 4: Reserving, where an estimate of the final cost is recorded.
+Step 5: Settlement and payment to the customer or supplier.
+Step 6: Recovery, such as subrogation or salvage, and closure of the claim.
+
+Business analysts often work on claims transformation programmes. Typical goals include reducing the time from first notification to settlement, increasing straight-through processing for simple claims, and improving fraud detection without slowing down honest customers. When you analyse a claims process, always measure the current state first, using metrics such as cycle time, cost per claim, and customer satisfaction.
+
+## Gathering requirements with insurance stakeholders
+
+Insurance stakeholders are busy, specialised and often speak in technical jargon. Your job is to make their knowledge explicit. Good elicitation techniques include structured interviews, workshops, observing claims handlers at work, and reviewing existing policy wordings and underwriting guidelines.
+
+There is an important difference between business requirements and functional requirements. Business requirements describe what the organisation needs to achieve, such as reducing claims leakage by five per cent. Functional requirements describe what the system must do, such as automatically flagging any claim reported within fourteen days of policy inception for fraud review.
+
+The requirements process can be followed as a sequence:
+
+Step 1: Identify stakeholders and agree the scope.
+Step 2: Elicit needs through interviews and workshops.
+Step 3: Analyse and model the process and data.
+Step 4: Document requirements and acceptance criteria.
+Step 5: Validate and prioritise with stakeholders, for example using MoSCoW.
+Step 6: Manage changes and trace requirements through testing.
+
+## Regulation and data
+
+Insurers operate in a heavily regulated environment. In the United Kingdom, the Financial Conduct Authority expects firms to deliver good outcomes for customers under the Consumer Duty. Prudential rules such as Solvency II require insurers to hold enough capital, and accounting standards such as IFRS 17 change how insurance contracts are measured and reported. Data protection law also limits how customer data can be used.
+
+For a business analyst, this means every requirement should be checked for regulatory impact. Ask who could be harmed if this goes wrong, what data is being used and why, and what evidence the firm will need to show the regulator. Build these questions into your templates so they are never forgotten.
+
+Consumer Duty: A UK regulatory standard requiring firms to act to deliver good outcomes for retail customers.
+Solvency II: The European prudential regime that sets capital requirements for insurers, retained in adapted form in the UK.
+Claims leakage: Money lost through inefficient claims handling, overpayments or undetected fraud.
+
+## Summary
+
+To summarise, business analysis in insurance means understanding how insurers make and keep promises. You need to know the value chain, the claims lifecycle, and the regulatory context. You need strong elicitation skills to turn specialist knowledge into clear, testable requirements. And you must always consider the impact of change on customers, data and the wider business. In the next module, we will model an end-to-end motor claim using process diagrams and user stories.

@@ -1,0 +1,177 @@
+﻿1. Insurance Basics – From Risk to Financial Protection
+
+
+Let's discuss about insurance and what it offers.
+So insurance in simple terms is a way to protect yourself from big financial loss by paying
+a small amount of money regularly.
+Big financial loss could be loss of health or loss of life or loss of any of the assets
+such as house, car, bike or luggage during travelling.
+So the benefit of insurance is, instead of one person taking a big risk alone, many people
+contribute small amounts and the insurance company pays the person who faces the loss.
+To understand it better, let's take an example.
+There are 1000 people and they are paying $1000 per year for their health insurance
+and the insured amount that they are getting is $100,000 i.e.100x the amount that they are given.
+So total money that would be collected is $1000 in 2000 people that would be $1 million
+and if unfortunately 70 people met with an accident, there could be minor accidents which
+cost around $3000 or it could be a major accident which would cost around $100,000.
+But in total, combinedly for the 70 people, it costs around $700,000.
+So it is a win-win for everybody.
+Firstly, for the policyholder, let's suppose they met with an accident which cost around $20,000.
+So they are just paying $1000.
+So instead of $20,000 which could wipe out their a large amount of wealth, they have
+just paid $1000 which would help them in saving so much.
+And for the insurance company, the total amount that is collected is $1 million and they have spent $700,000.
+So the profit is $300,000.
+That's how it is a win-win for everybody.
+The two major persona in an insurance is the policyholder and the insurer.
+Policyholder is a person who buys the insurance, pays the premium, gets protection against risk.
+Example could be us or an entity as well.
+So in short, they transfer their financial risk to the insurance company.
+Now let's discuss about insurer.
+That is the insurance company.
+So it could be an individual and in most cases, it is an entity which collects premium
+from many people, manages risk, pays claim when loss happens.
+So example could be United Health Group in US and in India, it could be Life Insurance
+Corporation that is LIC or Max Life Insurance.
+They follow regulatory rules.
+They promise to pay compensation if the, in short, event happens.
+
+
+2. Key Players in the Insurance Ecosystem 
+Key Participants in Insurance Ecosystem
+Customer or the Policyholder
+As we have discussed it, we will be quickly touching it.
+The person or the entity who buys the insurance policy
+pays the premium and receives financial protection against specific risk.
+Then Insurance Agent or Broker
+An intermediary who helps customers choose the right insurance product
+and assist in policy purchase and servicing.
+In short, Insurance Agent is the middle man
+between the policyholder and the insurance company.
+Underwriting Team
+This is one of the most important team in insurance.
+This team evaluates the risk based on age, health, income, lifestyle
+and based on all these conditions,
+they decide whether they need to give this policy to the customer or not.
+They also decide the premium amount based on various factors such as age and health.
+Let's take an example.
+A 25-year-old healthy person may get lower premium
+compared to a 55-year-old diabetic person.
+As we have discussed that a person with less diseases will get a lower premium.
+Insurance Company
+The company that collects premium for a customer
+and promises to pay compensation if the insured event occurs.
+Example is United Health Group. Claims Team
+This team comes into the picture when the policyholder
+had an unfortunate event and asked for the claim.
+So, the team is responsible for verifying the submitted documents,
+checking policy validity and coverage.
+They can investigate fraud if required.
+They will approve or reject the claim based on various factors
+and they will process the payment.
+Reinsurer
+A company that provides insurance to insurance companies to reduce their financial risk.
+Not in all the conditions, the insurance company will go to reinsurer and ask to insure it.
+So, the conditions are or the situations are
+when the insured amount is too high,
+when the insurance company is going to a risky market.
+So, in those conditions, insurance company might go to reinsurer.
+So, example is if insurance company issue 500 crore worth of policies,
+it may transfer part of that risk to a reinsurer.
+An example of reinsurer is Munich Re Swiss Re. Regulator
+The authority that supervises insurance companies and protect customer interest.
+So, regulator helps in protecting the policyholder,
+approving the insurance product,
+prevents unethical activities.
+In India, the regulator is Insurance Regulatory and Development Authority of India.
+And in USA, based on the province or the state, they have their authorities.
+And in US, each state has its own insurance regulator.
+
+
+3. Insurance Industry Workflow (Value Chain & Core Operations) 
+Let's discuss the end-to-end insurance flow. Firstly, the insurance company will design the
+product and they will mention what all things would be covered and what would be the premium
+that would be charged from the clients. Then they would market their product using different
+channels and once the customer is interested in taking up the insurance product, the underwriting
+team would assess whether the client is appropriate for that product or not based on the age, medical
+issues and other criteria. If the customer is appropriate, then the policy would be shared with
+him and if any changes need to be done such as changes in the nominee details or address,
+then the policy servicing team would manage and support that. If there is any casualty,
+then the claims management team would validate whether the claim is appropriate and settle it
+out. Further, if the insurance company feels that the risk is too high such as the sum in short
+is high or the market in which they are going is risky, then they would go to the insurer and
+manage and transfer the risk. So, we have discussed it on a very high level. Let's deep dive into it.
+Firstly, the product development. Design insurance product based on risk analysis,
+customer needs, actuarial calculations and regulatory approval. Actuarial calculations
+is basically here the team would evaluate what is the probability that a casualty would happen
+and what would be the payout for that. Further, they would decide what would be the premium that
+should be charged from the customers. Marketing sales is just promoting the products, then the
+proposal would be submitted and then there would be the underwriting team which would evaluate the
+risk profile of the customer and decide approval rejection of the premium loading. So, premium
+loading would be decided on the client's profile such as age, medical issues and other factors.
+Then the policy would be issued to the customer and premium would be taken from the customer and
+also if the renewal is needed, then the renewal process would be done. If any servicing or any
+changes needs to be done, then the policy servicing team would do that. A management team would
+receive the claim request, they would verify the documents and based on that they will decide
+whether to approve or reject the claim and the claim settlement team would disburse the claim
+amount to beneficiary and then they will close the case. Further, the reinsurance part in this
+the insurance company will go to a reinsurer and then they would transfer the part of high value or
+high risk exposure to them for financial stability.
+
+
+4. Insurance Terminologies & Concepts 
+Let's go through insurance terminologies so that we can understand the domain better.
+Premium pretty easy amount paid by the policyholder to the insurance company.
+Example so for a term plan if we have paid 15,000 per year then 15,000 would be our premium.
+Summer short the guaranteed amount paid by the insurer if the unfortunate event occurs.
+Let's suppose we have a term plan of 1 crore summer short and if the policyholder dies
+then the nominee will get 1 crore amount.
+Nominee the person who receives the insurance money after the policyholder's death.
+Rider additional benefit added to the base policy for extra protection by paying extra premium.
+So let's take an example we have bought a term plan if we add critical illness in that
+we will get the summer short even if we fall ill due to critical illness.
+So if the base policy is 50 lakhs accidental rider is 20 lakhs then the total payout in
+accident would be 70 lakhs underwriting.
+It is a process of evaluating risk before approving a policy.
+So underwriter basically evaluate the risk and validates whether the policy should be
+given to the policyholder or not so that it will benefit the insurance company.
+So underwriter would check age health condition income lifestyle habits such as smoking drinking
+or any other right example a smoker may be charged higher premium than a non-smoker actuary
+or actuarial science.
+So actuaries are the experts who calculate risk and decide premium pricing using statistics
+and probability.
+So they decides the premium pricing for term plan for health insurance based on various
+factors of factors are mortality tables risk models historical data.
+So they will go through the historical data and then they might predict that today's premium
+pricing and they will see the mortality tables which means that how many people are dead
+of a particular age group based on all these factors.
+They will calculate the premium pricing claim a formal request made by policyholder to receive
+the insured amount co-payment percentage of claim amount paid by policyholder.
+So co-payment is usually seen in the corporate policy corporate insurance policies wherein
+there will be like 10 to 15 percent of the co-pay and the rest amount will be paid by
+the insurance company.
+So we can take an example if we fall ill and probably we are in an ICU and that whole thing
+would cost around 1 lakh rupees and if the policy have 10 percent co-pay.
+So we have to pay 10,000 rupees from our own and 90,000 would be paid by the insurance
+company deductible deductible and co-pay are almost similar in co-pay we have to pay based
+on the percentage deductible we have a fixed amount right percentage and the fixed amount
+that is a difference.
+So deductible is a fixed amount you must pay first from your pocket before the insurance
+company starts paying.
+Why do insurance company use deductible to prevent small claims to reduce misuse of insurance.
+So consider let's consider an example the hospital bill is 1 lakh rupees deductible
+amount is 20,000 rupees.
+So instead of a percentage there is a fixed amount.
+So we have to pay 20,000 and rest 80,000 would be paid by the insurance company.
+Surrender value it is the amount the insurance company pays you if you decide to close the
+policy before its maturity date we can take an example of an endowment plan which is basically
+a term plan with savings and let's suppose the endowment plan is for 30 years and if
+you want to close the close that endowment plan after six years then we will get the
+surrender value we won't get the complete value will get the surrender value which would
+be the amount that we have given minus 30 to 40 percent something I thought lapse and
+revival of the policy lapse is basically policy becomes inactive revival is policy reactivated
+after paying dues plus interest annuity annuity is a fixed amount of money that we receive
+regularly that would be monthly quarterly or yearly after retirement.
+So let's take an example we have paid 50 lakh to insurance company and we have bought an
+annuity plan right and from that plan we will get 30,000 per month from fall left so that
+regular payment of 30,000 rupees would be call an annuity.
